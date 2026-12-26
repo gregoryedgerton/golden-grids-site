@@ -20,7 +20,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@gifcommit/golden-grids": "^5.0.0",
+    "@gifcommit/golden-grids": "^5.0.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.1"
   },
